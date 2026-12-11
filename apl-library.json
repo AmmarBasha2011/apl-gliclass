@@ -1,0 +1,20 @@
+{
+  "name": "gliclass",
+  "package": "gliclass",
+  "version": "1.0.0",
+  "title": "مكتبة gliclass للغة APL",
+  "description": "مكتبة gliclass للغة APL. كلمات عربية للغة APL تلف حزمة gliclass.",
+  "entry": "gliclass_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gliclass"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gliclass"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gliclass"
+}
